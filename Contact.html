@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="logo">Contact Us</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="tips.html">Tips</a>
+  </nav>
+</header>
+
+<main class="contact-container">
+  <div class="contact-info"></div>
+  <h2>Get in Touch</h2>
+    <p><strong>Phone:</strong> 073-345-6789</p>
+    <p><strong>WhatsApp:</strong> 073-345-6789</p>
+    <p><strong>Email:</strong> info@geoffsplumbing.co.za</p>
+  </div>
+
+  <form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <label><strong>Select Service:</strong></label><br>
+<select required>
+  <option value="">-- Choose a Service --</option>
+  <option>Leak Repairs</option>
+  <option>Drain Cleaning</option>
+  <option>Geyser Installation</option>
+  <option>Bathroom Renovations</option>
+  <option>Garbage Disposal Installation</option>
+</select><br><br>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="map">
+    <iframe src="https://maps.google.com/maps?q=Johannesburg&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</main>
+
+<script>
+function sendMessage(e){
+  e.preventDefault();
+  alert("Message sent successfully! We will contact you soon.");
+}
+</script>
+
+<footer>
+  <p>&copy; 2026 Geoff's Plumbing</p>
+</footer>
+</body>
+</html>
